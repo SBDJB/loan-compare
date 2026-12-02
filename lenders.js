@@ -10,7 +10,7 @@
 //
 // Fields: minAmount/maxAmount in dollars (null = not published on the page we checked);
 // terms is either {min, max} in months or a list of the specific terms offered.
-window.LENDERS_CHECKED = "November 24, 2026";
+window.LENDERS_CHECKED = "December 1, 2026";
 
 window.LENDERS = [
   {
@@ -53,9 +53,9 @@ window.LENDERS = [
     name: "SoFi",
     url: "https://www.sofi.com/personal-loans/",
     minApr: 6.49, maxApr: 35.49,
-    minAmount: null, maxAmount: null,
+    minAmount: 5000, maxAmount: 100000,
     terms: { min: 24, max: 84 },
-    fee: "No origination fee on the rates shown",
+    fee: "Origination fee 0% to 7%, or no fee if you choose that option",
     note: "Rates shown include 0.25% autopay and 0.25% member discounts."
   },
   {
